@@ -34,7 +34,7 @@ const TRAIL_GIVEBACK = 0.015;
 const MAX_HOLD = 20;
 const PACER_HOLD = 4;
 const COOLDOWN = 9;
-const PACER_START = 36;
+const PACER_START = 34; // start floor insurance a little earlier in quiet windows
 const PACER_LOT = 0.15;
 const MIN_NOTIONAL_USD = 50;
 
